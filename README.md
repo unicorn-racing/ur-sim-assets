@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<h1 align="center">sim-assets</h1>
+<h1 align="center">ur-sim-assets</h1>
 
 <p align="center"><b>The car, its sensors and the lab hall as USD, for UR-Isaac</b></p>
 
@@ -19,7 +19,7 @@
 
 <p align="center"><b>English</b> · <a href="README.ko.md">한국어</a></p>
 
-<p align="center"><sub><a href="https://github.com/unicorn-racing/racestack">racestack</a> · <a href="https://github.com/unicorn-racing/pitwall">pitwall</a> · <a href="https://github.com/unicorn-racing/lidar2d-slam">lidar2d-slam</a> · <a href="https://github.com/unicorn-racing/ur-isaac">ur-isaac</a> · <b>sim-assets</b> · <a href="https://github.com/unicorn-racing/sim2real">sim2real</a> · <a href="https://github.com/unicorn-racing/docs">docs</a></sub></p>
+<p align="center"><sub><a href="https://github.com/unicorn-racing/racestack">racestack</a> · <a href="https://github.com/unicorn-racing/pitwall">pitwall</a> · <a href="https://github.com/unicorn-racing/lidar2d-slam">lidar2d-slam</a> · <a href="https://github.com/unicorn-racing/ur-isaac">ur-isaac</a> · <b>ur-sim-assets</b> · <a href="https://github.com/unicorn-racing/sim2real">sim2real</a> · <a href="https://github.com/unicorn-racing/docs">docs</a></sub></p>
 
 <p align="center">
   <img src="docs/img/assets.gif" alt="hall twin, textures and the car in the simulator" width="100%">
@@ -84,7 +84,7 @@ The tools here that import the simulator (`tools/people/`, `tools/room_i104/`, `
 Paste this into a coding agent (Claude Code, Codex, Gemini CLI, ...):
 
 ```text
-Clone https://github.com/unicorn-racing/sim-assets and read README.md.
+Clone https://github.com/unicorn-racing/ur-sim-assets and read README.md.
 Fetch the assets onto this machine following "Install and use → By hand"
 (ur-isaac fetch-assets, which is sim/scripts/fetch_assets.sh).
 Then confirm that the archive checksum and every file in MANIFEST.sha256 checked out,

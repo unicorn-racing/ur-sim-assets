@@ -6,7 +6,7 @@
   </picture>
 </p>
 
-<h1 align="center">sim-assets</h1>
+<h1 align="center">ur-sim-assets</h1>
 
 <p align="center"><b>The car, its sensors and the lab hall as USD, for UR-Isaac</b></p>
 
@@ -19,7 +19,7 @@
 
 <p align="center"><a href="README.md">English</a> · <b>한국어</b></p>
 
-<p align="center"><sub><a href="https://github.com/unicorn-racing/racestack">racestack</a> · <a href="https://github.com/unicorn-racing/pitwall">pitwall</a> · <a href="https://github.com/unicorn-racing/lidar2d-slam">lidar2d-slam</a> · <a href="https://github.com/unicorn-racing/ur-isaac">ur-isaac</a> · <b>sim-assets</b> · <a href="https://github.com/unicorn-racing/sim2real">sim2real</a> · <a href="https://github.com/unicorn-racing/docs">docs</a></sub></p>
+<p align="center"><sub><a href="https://github.com/unicorn-racing/racestack">racestack</a> · <a href="https://github.com/unicorn-racing/pitwall">pitwall</a> · <a href="https://github.com/unicorn-racing/lidar2d-slam">lidar2d-slam</a> · <a href="https://github.com/unicorn-racing/ur-isaac">ur-isaac</a> · <b>ur-sim-assets</b> · <a href="https://github.com/unicorn-racing/sim2real">sim2real</a> · <a href="https://github.com/unicorn-racing/docs">docs</a></sub></p>
 
 <p align="center">
   <img src="docs/img/assets.gif" alt="hall twin, textures and the car in the simulator" width="100%">
@@ -84,7 +84,7 @@ The lab hall from a lidar map and phone video: walls, floor, curtains, objects, 
 코딩 에이전트(Claude Code, Codex, Gemini CLI …)에 이것을 붙여 넣는다.
 
 ```text
-https://github.com/unicorn-racing/sim-assets를 받아 README.ko.md를 읽어라.
+https://github.com/unicorn-racing/ur-sim-assets를 받아 README.ko.md를 읽어라.
 "설치와 사용 → 직접"대로 이 컴퓨터에 에셋을 받아라
 (ur-isaac fetch-assets, 곧 sim/scripts/fetch_assets.sh).
 그다음 묶음의 체크섬과 MANIFEST.sha256의 파일마다 확인이 통과했는지 보고,
