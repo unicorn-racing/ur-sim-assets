@@ -76,6 +76,10 @@ The lab hall from a lidar map and phone video: walls, floor, curtains, objects, 
 차의 설정(치수, 구동기, 센서 장착)은 `sim`의 `ur_isaac/vehicles/`에 있고, USD는 `ur_isaac.paths.car_usd()`로 이 묶음에서 찾는다.
 덕트 트랙은 코드가 메시를 만들고(`sim`의 `ur_isaac/worlds/duct/`), 덕트 천 무늬 두 장도 코드와 함께 있다.
 
+## 3D 트랙
+
+`tracks/my_track_v2/`: 그림과 GIF는 [English README의 3D tracks 절](README.md#3d-tracks)을 본다.
+
 ## 설치와 사용
 
 시뮬레이터를 불러오는 도구(`tools/people/`, `tools/room_i104/`, `tools/carbon/`)는 UR-Isaac(저장소 `ur-isaac`, 옛 `sim`) **0.2.0 이상**이 필요하다(`import ur_isaac`).
