@@ -21,29 +21,26 @@
 
 <p align="center"><sub><a href="https://github.com/unicorn-racing/racestack">racestack</a> · <a href="https://github.com/unicorn-racing/pitwall">pitwall</a> · <a href="https://github.com/unicorn-racing/lidar2d-slam">lidar2d-slam</a> · <a href="https://github.com/unicorn-racing/ur-isaac">ur-isaac</a> · <b>ur-sim-assets</b> · <a href="https://github.com/unicorn-racing/sim2real">sim2real</a> · <a href="https://github.com/unicorn-racing/docs">docs</a></sub></p>
 
-<p align="center">
-  <img src="docs/img/assets.gif" alt="hall twin, textures and the car in the simulator" width="100%">
-</p>
-
 <table>
 <tr>
-<td width="33%" valign="top">
-
-**🚗 Car**<br>
-UNICORN_5 assembly: chassis, tire material, Mid-360, camera and NUC, referenced by relative paths.
-
+<td width="33%" valign="top" align="center">
+<img src="docs/img/car_front.png" alt="the UNICORN_5 car in the simulator"><br>
+<b>🚗 Vehicles</b><br>
+UNICORN_5 1/10 car: double-wishbone chassis, tire material, Mid-360, camera and NUC, referenced by relative paths.
+</td>
+<td width="33%" valign="top" align="center">
+<img src="docs/img/tracks_overview.gif" alt="3D tracks with crossings and humps"><br>
+<b>🏁 Tracks</b><br>
+3D track meshes with crossings and humps, plus the lab hall (walls, floor, curtains, baked textures).
 </td>
 <td width="33%" valign="top">
-
-**🏛️ Hall v2**<br>
-The lab hall from a lidar map and phone video: walls, floor, curtains, objects, baked textures.
-
-</td>
-<td width="33%" valign="top">
-
-**📦 One archive**<br>
-<code>ur-isaac fetch-assets</code> fetches, checks and unpacks a single release archive.
-
+<b>🛠️ Tools</b><br>
+<code>tools/tracks</code> track mesh builder<br>
+<code>tools/room_i104</code> hall builder<br>
+<code>tools/carbon</code> carbon plate and parts<br>
+<code>tools/people</code> avatars<br>
+<code>tools/make_mid360_pattern.py</code> Mid-360 scan pattern<br><br>
+<code>ur-isaac fetch-assets</code> fetches, checks and unpacks one release archive.
 </td>
 </tr>
 </table>
