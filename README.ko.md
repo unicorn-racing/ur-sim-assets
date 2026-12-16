@@ -68,6 +68,7 @@ The lab hall from a lidar map and phone video: walls, floor, curtains, objects, 
 | `hall_v2/hall_v2_layout.json` | 홀의 치수와 물체 배치 (트랙 배치 도구가 방 좌표계를 읽음) | 0.4 MB |
 | `room_i104/room_i104_flat.usda` | 연구실 I104호 트윈 (12.6 × 29.1 m, L자, 천장 4.54 m). 벽·바닥·기둥은 라이다 지도에서, 바닥 텍스처는 bag 카메라 프레임에서, 가구는 종류별 단순 모델 | |
 | `room_i104/room_i104_spec.json`, `room_i104_objects.json` | 방의 벽·기둥·문 치수, 물체 목록(종류, 중심, 크기, 덕트 중심선) | |
+| `tracks/my_track_v2/` | 3D 시험 트랙(폭 1 m 고가 데크, 교차 6곳, 뱅크, 128 m, 높이 0.16~1.05 m): OBJ/STL 메시, 3D 중심선(`centerline_smooth.json`: x, y, z, yaw, pitch, bank), `track.json`(단위, 좌표계, 통계, 만드는 명령), 편집기 원본, 미리보기. `variants/humps_1m/`은 직선 구간의 두 봉우리(1.0 m, 0.5 m). `tools/tracks/build_mesh.py`로 만든다. 높이 그림(height image)은 교차 구간을 담지 못하므로 메시로 쓴다 | 40 MB |
 | `car/chassis/carbon/` | 카본 플레이트 차 (관절 차 11 몸체; 메시와 텍스처는 우리 부품 사진에서) | 8.6 MB |
 
 모두 합쳐 약 70 MB(에셋 파일 약 130개; room_i104와 카본 차를 더하기 전 0.1.1-beta는 61 MB, 84개, 릴리스 묶음 `tar.zst` 15.5 MB)다. git LFS 없이 일반 git으로 둔다.

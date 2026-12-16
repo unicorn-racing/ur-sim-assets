@@ -53,6 +53,19 @@
 | `room_i104/textures/floor_photo_*.png`, `tools/room_i104/textures/floor_photo_*.png` | 우리 영상 | 같은 bag의 카메라 프레임에서 바닥만 보이는 조각 5개(`tools/room_i104/floor_photo.json`)를 조명을 빼고 이어 붙인 4 m 타일. `sim2real`의 `scripts/room/floor_texture.py`, `scripts/room/rooms/i104_floor_crops.json`. 사람·글자 없음 |
 | 그 밖의 `room_i104/textures/*.png`, `room_i104/objects/textures/*.png`, `tools/room_i104/textures/*.png` | 우리가 만듦 (절차적) | `tools/room_i104/make_textures.py`(numpy 잡음, 줄무늬). 색은 프레임을 보고 어림한 값(회색 카드 없음) |
 
+## tracks/ (3D 트랙)
+
+| 파일 | 분류 | 근거 |
+|---|---|---|
+| `tracks/my_track_v2/track_source.json` | 우리가 만듦 | RaceCode-Bench(UR-Sim)의 트랙 편집기(`tracks3d/editor`)에서 사용자가 점을 찍어 만든 제어점(36개)과 교차·다리 계산. 2026-12-12 |
+| `tracks/my_track_v2/mesh/*`, `centerline_smooth.json`, `report.json`, `supports.json` | 우리가 만듦 (스크립트) | `tools/tracks/build_mesh.py track_source.json OUT --scale 1.0 --rest-on-floor` (RaceCode-Bench 78901aa 시점의 `scripts/track3d/build_mesh.py`). 2026-12-16에 같은 명령으로 다시 만들어 `deck_top_05.obj`가 바이트까지 같음을 확인 |
+| `tracks/my_track_v2/variants/humps_1m/*` | 우리가 만듦 (스크립트) | 같은 명령에 `--humps "7.0:1.0:3.0,14.5:0.5:2.5"`. 인자는 기록이 없어 캐시된 결과의 중심선 높이 차이에서 되짚었고, 다시 만든 `deck_top_00.obj`가 바이트까지 같고 중심선 z 차이가 0.0 m임을 확인(2026-12-16) |
+| `tracks/my_track_v2/mesh/deck_tex.png` | 우리가 만듦 (절차적) | `build_mesh.py`가 만드는 아스팔트 무늬 |
+| `tracks/my_track_v2/preview.png`, `track.json` | 우리가 만듦 | 중심선에서 matplotlib로 그린 그림, 통계는 `report.json`에서 |
+| `tools/tracks/build_mesh.py` | 우리가 만듦 | 위와 같음 |
+
+홀 안 배치(`track.json`의 `hall_placement`)는 가정이다: 실제 홀 바닥에서 재지 않았다.
+
 ## 그 밖
 
 | 파일 | 분류 | 근거 |

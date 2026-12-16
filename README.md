@@ -68,6 +68,7 @@ This repository holds the large files (not code) that `sim` (the simulator repos
 | `hall_v2/hall_v2_layout.json` | Hall dimensions and object placement (the track layout tool reads the room frame from it) | 0.4 MB |
 | `room_i104/room_i104_flat.usda` | Twin of lab room I104 (12.6 × 29.1 m, L-shaped, ceiling 4.54 m): walls, floor and pillars from a lidar map, floor texture from bag camera frames, furniture as simple per-kind models | |
 | `room_i104/room_i104_spec.json`, `room_i104_objects.json` | Room walls, pillars and doors; object list (kind, centre, size, duct centre lines) | |
+| `tracks/my_track_v2/` | 3D test track (1 m wide elevated deck, 6 crossings, banks, 128 m, 0.16 to 1.05 m high): OBJ/STL meshes, 3D centre line (`centerline_smooth.json`: x, y, z, yaw, pitch, bank), `track.json` (units, frame, stats, build commands), editor source, preview. `variants/humps_1m/` = the two-hump straight (1.0 m and 0.5 m). Built by `tools/tracks/build_mesh.py`. For MuJoCo-type simulators: a height image cannot hold the crossings | 40 MB |
 | `car/chassis/carbon/` | Carbon-plate car (articulated, 11 bodies; meshes and textures from our part photos) | 8.6 MB |
 
 In total about 70 MB (about 130 asset files; 0.1.1-beta before room_i104 and the carbon car was 61 MB, 84 files, release archive `tar.zst` 15.5 MB). The files are kept in plain git, without git LFS.
