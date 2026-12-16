@@ -1,0 +1,74 @@
+{
+ "name": "my_track_v2",
+ "version": 1,
+ "description": "Closed 1 m wide elevated test track with 6 over/under crossings, banked turns and a raised deck on posts (one height per (x,y) does NOT hold: use the meshes, not a height image).",
+ "units": "m",
+ "frame": {
+  "up": "+z",
+  "z0": "floor level (deck rests on the floor at its lowest point: built with --rest-on-floor)",
+  "origin": "track editor frame (x,y in a 30 x 15 m box), not the hall frame F",
+  "handedness": "right-handed, yaw counter-clockwise from +x"
+ },
+ "lane": {
+  "width_m": 1.0,
+  "deck_thickness_m": 0.04,
+  "bank_convention": "bank > 0: right edge higher (banked left turn), radians"
+ },
+ "centerline": {
+  "file": "centerline_smooth.json",
+  "stations": 6409,
+  "ds_m": 0.02,
+  "fields": {
+   "s": "arc length [m]",
+   "x": "[m]",
+   "y": "[m]",
+   "z": "deck-top height at the centre line [m]",
+   "yaw": "[rad]",
+   "pitch": "[rad], > 0 nose up",
+   "bank": "[rad]",
+   "kap": "curvature [1/m]"
+  },
+  "closed": true
+ },
+ "stats": {
+  "length_m": 128.17,
+  "z_min": 0.163,
+  "z_max": 1.046,
+  "max_slope_pct": 16.5,
+  "max_bank_deg": 16.2,
+  "r_min_m": 0.848,
+  "min_vertical_gap_at_crossings_m": 0.373,
+  "supports": 211,
+  "triangles": 346086,
+  "watertight": true
+ },
+ "crossings": 6,
+ "meshes": {
+  "road_top": "mesh/deck_top_NN.obj (17 chunks, textured with mesh/deck_tex.png)",
+  "sides": "mesh/deck_body_NN.obj (17 chunks)",
+  "supports": "mesh/supports.stl",
+  "deck_full_stl": "mesh/deck.stl (watertight, 17 MB)",
+  "note": "UR-Mujoco merges the chunks into one OBJ per group before use (mujoco_warp ray casting misses some separate chunks)."
+ },
+ "variants": {
+  "humps_1m": {
+   "dir": "variants/humps_1m",
+   "how": "copy these files over the base (mesh chunks deck_top_00-02, deck_body_00-02 go into mesh/; supports.stl, supports.json, centerline_smooth.json, report.json replace the base ones); deck.stl is not shipped, rebuild it with the command",
+   "build": "python tools/tracks/build_mesh.py tracks/my_track_v2/track_source.json OUT --scale 1.0 --rest-on-floor --humps \"7.0:1.0:3.0,14.5:0.5:2.5\"",
+   "description": "two raised-cosine humps on the long straight: 1.0 m high (s = 7.0 m, half length 3.0 m) and 0.5 m high (s = 14.5 m, half length 2.5 m); z_max 1.48 m, max slope 55.6 %"
+  }
+ },
+ "build": {
+  "base": "python tools/tracks/build_mesh.py tracks/my_track_v2/track_source.json OUT --scale 1.0 --rest-on-floor",
+  "script": "tools/tracks/build_mesh.py",
+  "source": "track_source.json (editor control points; made with our track editor, not public yet)",
+  "reproduced": "2026-12-16: both builds reproduce deck_top_00 (and the base deck_top_05) byte for byte; centerline z of humps_1m matches to 0.0 m"
+ },
+ "hall_placement": {
+  "status": "assumed, not measured",
+  "note": "In the hall_v2 floor frame F the track was placed by a grid search (rotation 98 deg, offset about 9.41 m, 5.92 m); the track barely fits and the real hall layout is not confirmed. Do not rely on it for the real floor."
+ },
+ "made_by": "UR-Sim (UR-Mujoco racing environment)",
+ "created": "2026-12-12",
+ "license": "MIT (same as this repository)"
+}

@@ -53,6 +53,20 @@
 | `room_i104/textures/floor_photo_*.png`, `tools/room_i104/textures/floor_photo_*.png` | 우리 영상 | 같은 bag의 카메라 프레임에서 바닥만 보이는 조각 5개(`tools/room_i104/floor_photo.json`)를 조명을 빼고 이어 붙인 4 m 타일. `sim2real`의 `scripts/room/floor_texture.py`, `scripts/room/rooms/i104_floor_crops.json`. 사람·글자 없음 |
 | 그 밖의 `room_i104/textures/*.png`, `room_i104/objects/textures/*.png`, `tools/room_i104/textures/*.png` | 우리가 만듦 (절차적) | `tools/room_i104/make_textures.py`(numpy 잡음, 줄무늬). 색은 프레임을 보고 어림한 값(회색 카드 없음) |
 
+## tracks/ (3D tracks)
+
+| File | Class | Evidence |
+|---|---|---|
+| `tracks/my_track_v2/track_source.json` | made by us | Control points (36) and crossing/bridge computation from our track editor (not public yet), points placed by the user. 2026-12-12 |
+| `tracks/my_track_v2/mesh/*`, `centerline_smooth.json`, `report.json`, `supports.json` | made by us (script) | `tools/tracks/build_mesh.py track_source.json OUT --scale 1.0 --rest-on-floor` (the same script as `tools/tracks/build_mesh.py`). Rebuilt with the same command on 2026-12-16: `deck_top_05.obj` identical byte for byte |
+| `tracks/my_track_v2/variants/humps_1m/*` | made by us (script) | Same command plus `--humps "7.0:1.0:3.0,14.5:0.5:2.5"`. The arguments were not recorded; they were recovered from the centre-line height difference of the cached result and verified: the rebuilt `deck_top_00.obj` is identical byte for byte and the centre-line z differs by 0.0 m (2026-12-16) |
+| `tracks/my_track_v2/mesh/deck_tex.png` | made by us (procedural) | Asphalt pattern written by `build_mesh.py` |
+| `tracks/my_track_v2/preview.png`, `docs/img/tracks_*` | made by us | Figure drawn from the centre line with matplotlib; GIFs captured from the UR-Sim viewer (pure pursuit, 8 cars, assumed suspension values, English labels) |
+| `tracks/my_track_v2/track.json` | made by us | Statistics from `report.json` |
+| `tools/tracks/build_mesh.py` | made by us | As above |
+
+The placement in the hall (`hall_placement` in `track.json`) is an assumption: it was not measured on the real floor.
+
 ## 그 밖
 
 | 파일 | 분류 | 근거 |
