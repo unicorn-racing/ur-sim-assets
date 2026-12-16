@@ -36,7 +36,7 @@ UNICORN_5 1/10 car: double-wishbone chassis, tire material, Mid-360, camera and 
 <td width="33%" valign="top">
 <b>🛠️ Tools</b><br>
 <code>tools/tracks</code> track mesh builder<br>
-<code>tools/room_i104</code> hall builder<br>
+<code>tools/room_i104</code> I104 room builder<br>
 <code>tools/carbon</code> carbon plate and parts<br>
 <code>tools/people</code> avatars<br>
 <code>tools/make_mid360_pattern.py</code> Mid-360 scan pattern<br><br>
