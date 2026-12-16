@@ -57,8 +57,8 @@
 
 | File | Class | Evidence |
 |---|---|---|
-| `tracks/my_track_v2/track_source.json` | made by us | Control points (36) and crossing/bridge computation from the track editor of the RaceCode-Bench project (UR-Sim, `tracks3d/editor`), points placed by the user. 2026-12-12 |
-| `tracks/my_track_v2/mesh/*`, `centerline_smooth.json`, `report.json`, `supports.json` | made by us (script) | `tools/tracks/build_mesh.py track_source.json OUT --scale 1.0 --rest-on-floor` (`scripts/track3d/build_mesh.py` of RaceCode-Bench at 78901aa). Rebuilt with the same command on 2026-12-16: `deck_top_05.obj` identical byte for byte |
+| `tracks/my_track_v2/track_source.json` | made by us | Control points (36) and crossing/bridge computation from our track editor (not public yet), points placed by the user. 2026-12-12 |
+| `tracks/my_track_v2/mesh/*`, `centerline_smooth.json`, `report.json`, `supports.json` | made by us (script) | `tools/tracks/build_mesh.py track_source.json OUT --scale 1.0 --rest-on-floor` (the same script as `tools/tracks/build_mesh.py`). Rebuilt with the same command on 2026-12-16: `deck_top_05.obj` identical byte for byte |
 | `tracks/my_track_v2/variants/humps_1m/*` | made by us (script) | Same command plus `--humps "7.0:1.0:3.0,14.5:0.5:2.5"`. The arguments were not recorded; they were recovered from the centre-line height difference of the cached result and verified: the rebuilt `deck_top_00.obj` is identical byte for byte and the centre-line z differs by 0.0 m (2026-12-16) |
 | `tracks/my_track_v2/mesh/deck_tex.png` | made by us (procedural) | Asphalt pattern written by `build_mesh.py` |
 | `tracks/my_track_v2/preview.png`, `docs/img/tracks_*` | made by us | Figure drawn from the centre line with matplotlib; GIFs captured from the UR-Sim viewer (pure pursuit, 8 cars, assumed suspension values, English labels) |

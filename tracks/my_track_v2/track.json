@@ -61,14 +61,14 @@
  "build": {
   "base": "python tools/tracks/build_mesh.py tracks/my_track_v2/track_source.json OUT --scale 1.0 --rest-on-floor",
   "script": "tools/tracks/build_mesh.py",
-  "source": "track_source.json (editor control points; made with the track editor of the RaceCode-Bench repo, tracks3d/editor)",
+  "source": "track_source.json (editor control points; made with our track editor, not public yet)",
   "reproduced": "2026-12-16: both builds reproduce deck_top_00 (and the base deck_top_05) byte for byte; centerline z of humps_1m matches to 0.0 m"
  },
  "hall_placement": {
   "status": "assumed, not measured",
   "note": "In the hall_v2 floor frame F the track was placed by a grid search (rotation 98 deg, offset about 9.41 m, 5.92 m); the track barely fits and the real hall layout is not confirmed. Do not rely on it for the real floor."
  },
- "made_by": "UR-Sim (RaceCode-Bench, MuJoCo Warp racing environment)",
+ "made_by": "UR-Sim (UR-Mujoco racing environment)",
  "created": "2026-12-12",
  "license": "MIT (same as this repository)"
 }

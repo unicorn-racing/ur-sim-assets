@@ -204,7 +204,7 @@ def main():
         c["z"] = c["z"] - zlow; V = cross_section(c, a.thick); print(f"slab shifted by {-zlow:+.4f} m so its lowest point rests on z=0")
     F = faces_of(n); Vf = V.reshape(-1, 3)
     bad, vol = check_mesh(Vf, F)
-    write_stl(os.path.join(a.out, "deck.stl"), Vf, F, "racecode-bench deck")
+    write_stl(os.path.join(a.out, "deck.stl"), Vf, F, "ur-sim-assets deck")
     sup = supports(c, V); SV, SF = [], []
     for k, (cx, cy, zt) in enumerate(sup):
         v, f = box_mesh(cx, cy, zt); SF.append(f + 8 * k); SV.append(v)
