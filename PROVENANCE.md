@@ -71,4 +71,4 @@ The placement in the hall (`hall_placement` in `track.json`) is an assumption: i
 
 | 파일 | 분류 | 근거 |
 |---|---|---|
-| `tools/make_mid360_pattern.py`, `tools/room_i104/*.py`, `make_manifest.sh`, `make_archive.sh`, `README.md`, `NOTICE.md`, `PROVENANCE.md`, `MANIFEST.sha256`, `VERSION` | 우리가 만듦 | 이 저장소 |
+| `tools/make_mid360_pattern.py`, `tools/room_i104/*.py`, `make_archive.sh`, `README.md`, `NOTICE.md`, `PROVENANCE.md`, `docs/img/car_select.gif`, `docs/img/cars/*.gif`, `VERSION` | 우리가 만듦 | 이 저장소 |

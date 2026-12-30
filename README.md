@@ -21,12 +21,14 @@
 
 <p align="center"><sub><a href="https://github.com/unicorn-racing/racestack">racestack</a> · <a href="https://github.com/unicorn-racing/pitwall">pitwall</a> · <a href="https://github.com/unicorn-racing/lidar2d-slam">lidar2d-slam</a> · <a href="https://github.com/unicorn-racing/ur-isaac">ur-isaac</a> · <b>ur-sim-assets</b> · <a href="https://github.com/unicorn-racing/sim2real">sim2real</a> · <a href="https://github.com/unicorn-racing/docs">docs</a></sub></p>
 
+<p align="center"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/"><img src="docs/img/car_select.gif" alt="car select screen: the seven UNICORN cars turn on a stage one after another" width="100%"></a><br><sub>Click to pick a car on our blog</sub></p>
+
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<img src="docs/img/car_front.png" alt="the UNICORN_5 car in the simulator"><br>
+<a href="https://unicorn-racing.github.io/posts/simulator-cars-en/"><img src="docs/img/cars/srx8_gte.gif" alt="the SRX8 GTE car turning on a stage"></a><br>
 <b>🚗 Vehicles</b><br>
-UNICORN_5 1/10 car: double-wishbone chassis, tire material, Mid-360, camera and NUC, referenced by relative paths.
+1/10 race cars, with chassis, tire material, Mid-360, camera, NUC and detection box as separate USD files.
 </td>
 <td width="33%" valign="top" align="center">
 <img src="docs/img/tracks_overview.gif" alt="3D tracks with crossings and humps"><br>
@@ -46,6 +48,33 @@ UNICORN_5 1/10 car: double-wishbone chassis, tire material, Mid-360, camera and 
 </table>
 
 <!-- ur-header:end -->
+
+## Vehicles
+
+<table>
+<tr>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#srx8-gte-r"><img src="docs/img/cars/srx8_gte_r.gif" alt="SRX8 GTE-R turning on a stage" width="100%"></a><br><b>SRX8 GTE-R</b><br><sub>✅ drives in <a href="https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8">UR-MuJoCo</a></sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#slash-carbon"><img src="docs/img/cars/slash_carbon.gif" alt="Slash carbon turning on a stage" width="100%"></a><br><b>Slash carbon</b><br><sub>✅ drives in <a href="https://github.com/unicorn-racing/ur-isaac">UR-Isaac</a></sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#srx8-gte"><img src="docs/img/cars/srx8_gte.gif" alt="SRX8 GTE turning on a stage" width="100%"></a><br><b>SRX8 GTE</b><br><sub>3D model only</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#slash-4x4"><img src="docs/img/cars/slash.gif" alt="Slash 4x4 turning on a stage" width="100%"></a><br><b>Slash 4x4</b><br><sub>3D model only</sub></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#fiesta"><img src="docs/img/cars/fiesta.gif" alt="Fiesta turning on a stage" width="100%"></a><br><b>Fiesta</b><br><sub>3D model only</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#hama"><img src="docs/img/cars/hama.gif" alt="HAMA turning on a stage" width="100%"></a><br><b>HAMA</b><br><sub>3D model only</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#f1"><img src="docs/img/cars/f1.gif" alt="F1 turning on a stage" width="100%"></a><br><b>F1</b><br><sub>3D model only</sub></td>
+<td width="25%" align="center" valign="middle"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/"><b>Pick a car on the blog →</b></a></td>
+</tr>
+</table>
+
+| Car | Where its files are |
+|---|---|
+| SRX8 GTE-R | [`ur-mujoco/srx8/assets`](https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8/assets) (a lighter mesh, for CPU and GPU simulation) |
+| Slash carbon | here, `car/chassis/carbon/` (an earlier mesh of the same car; the picture shows the newer model) |
+| SRX8 GTE | not published yet; its first version, `UNICORN_5`, is here (`car/vehicles/UNICORN/UNICORN_5.usd`) and drives in UR-Isaac |
+| Slash 4x4, Fiesta, HAMA, F1 | not published yet, pictures only |
+
+The five RoboRacer cars are shown with the detection box (`car/devices/detection_box/`), centred over the rear axle. The box is added for the pictures; the car files do not contain it yet.
+Sizes are not to scale between cars. Some parts are estimated from photos.
 
 
 This repository holds the large files (not code) that `sim` (the simulator repository of the unicorn-racing organization) uses. Version 0.1.1-beta.
@@ -105,13 +134,13 @@ Paste this into a coding agent (Claude Code, Codex, Gemini CLI, ...):
 Clone https://github.com/unicorn-racing/ur-sim-assets and read README.md.
 Fetch the assets onto this machine following "Install and use → By hand"
 (ur-isaac fetch-assets, which is sim/scripts/fetch_assets.sh).
-Then confirm that the archive checksum and every file in MANIFEST.sha256 checked out,
+Then confirm that the archive checksum and the check of every file passed,
 and tell me where the assets were unpacked.
 If you do not know where the release archive is, ask me.
 ```
 
 The agent runs `ur-isaac fetch-assets` with the folder that holds the release archive.
-Check that it reports the archive checksum and the per-file `MANIFEST.sha256` check as passed,
+Check that it reports the archive checksum and the per-file check as passed,
 and that the files are in `~/.local/share/ur-isaac/assets` (or `UR_ISAAC_ASSETS`; before UR-Isaac 0.2: `~/.local/share/racing-sim/assets`, `RACING_SIM_ASSETS`).
 
 ### By hand
@@ -123,13 +152,12 @@ ur-isaac fetch-assets <folder with the archive, or host:folder>     # = sim/scri
 ```
 
 It copies `sim-assets-0.1.1-beta.tar.zst` and `.sha256`, checks the archive's checksum, unpacks it into `~/.local/share/ur-isaac/assets`
-(or `UR_ISAAC_ASSETS`), and checks every file against `MANIFEST.sha256`.
+(or `UR_ISAAC_ASSETS`), and checks every file against the checksum list inside the archive.
 
 ## Building the archive (maintainers)
 
 ```bash
-./make_manifest.sh && git commit -am "..."    # if you changed assets
-./make_archive.sh dist                         # dist/sim-assets-<VERSION>.tar.zst + .sha256 (git archive from HEAD)
+./make_archive.sh dist                         # dist/sim-assets-<VERSION>.tar.zst + .sha256 (from HEAD; adds the checksum list)
 ```
 
 ## Sources
