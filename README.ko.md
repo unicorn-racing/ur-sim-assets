@@ -21,12 +21,14 @@
 
 <p align="center"><sub><a href="https://github.com/unicorn-racing/racestack">racestack</a> · <a href="https://github.com/unicorn-racing/pitwall">pitwall</a> · <a href="https://github.com/unicorn-racing/lidar2d-slam">lidar2d-slam</a> · <a href="https://github.com/unicorn-racing/ur-isaac">ur-isaac</a> · <b>ur-sim-assets</b> · <a href="https://github.com/unicorn-racing/sim2real">sim2real</a> · <a href="https://github.com/unicorn-racing/docs">docs</a></sub></p>
 
+<p align="center"><a href="https://unicorn-racing.github.io/posts/simulator-cars/"><img src="docs/img/car_select.gif" alt="car select screen: the seven UNICORN cars turn on a stage one after another" width="100%"></a><br><sub>그림을 누르면 블로그에서 차를 골라 볼 수 있습니다</sub></p>
+
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<img src="docs/img/car_front.png" alt="the UNICORN_5 car in the simulator"><br>
+<a href="https://unicorn-racing.github.io/posts/simulator-cars/"><img src="docs/img/cars/srx8_gte.gif" alt="the SRX8 GTE car turning on a stage"></a><br>
 <b>🚗 Vehicles</b><br>
-UNICORN_5 1/10 car: double-wishbone chassis, tire material, Mid-360, camera and NUC, referenced by relative paths.
+1/10 race cars, with chassis, tire material, Mid-360, camera, NUC and detection box as separate USD files.
 </td>
 <td width="33%" valign="top" align="center">
 <img src="docs/img/tracks_overview.gif" alt="3D tracks with crossings and humps"><br>
@@ -46,6 +48,33 @@ UNICORN_5 1/10 car: double-wishbone chassis, tire material, Mid-360, camera and 
 </table>
 
 <!-- ur-header:end -->
+
+## 차량
+
+<table>
+<tr>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#srx8-gte-r"><img src="docs/img/cars/srx8_gte_r.gif" alt="SRX8 GTE-R turning on a stage" width="100%"></a><br><b>SRX8 GTE-R</b><br><sub>✅ <a href="https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8">UR-MuJoCo</a> 주행 가능</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#slash-carbon"><img src="docs/img/cars/slash_carbon.gif" alt="Slash carbon turning on a stage" width="100%"></a><br><b>Slash carbon</b><br><sub>✅ <a href="https://github.com/unicorn-racing/ur-isaac">UR-Isaac</a> 주행 가능</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#srx8-gte"><img src="docs/img/cars/srx8_gte.gif" alt="SRX8 GTE turning on a stage" width="100%"></a><br><b>SRX8 GTE</b><br><sub>3D 모델만</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#slash-4x4"><img src="docs/img/cars/slash.gif" alt="Slash 4x4 turning on a stage" width="100%"></a><br><b>Slash 4x4</b><br><sub>3D 모델만</sub></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#fiesta"><img src="docs/img/cars/fiesta.gif" alt="Fiesta turning on a stage" width="100%"></a><br><b>Fiesta</b><br><sub>3D 모델만</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#hama"><img src="docs/img/cars/hama.gif" alt="HAMA turning on a stage" width="100%"></a><br><b>HAMA</b><br><sub>3D 모델만</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#f1"><img src="docs/img/cars/f1.gif" alt="F1 turning on a stage" width="100%"></a><br><b>F1</b><br><sub>3D 모델만</sub></td>
+<td width="25%" align="center" valign="middle"><a href="https://unicorn-racing.github.io/posts/simulator-cars/"><b>블로그에서 차 고르기 →</b></a></td>
+</tr>
+</table>
+
+| 차 | 파일이 있는 곳 |
+|---|---|
+| SRX8 GTE-R | [`ur-mujoco/srx8/assets`](https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8/assets) (CPU·GPU 시뮬레이션용 가벼운 메시) |
+| Slash carbon | 이 저장소의 `car/chassis/carbon/` (같은 차의 이전 메시. 그림은 새 모델이다) |
+| SRX8 GTE | 아직 공개 안 함. 맨 처음 판인 `UNICORN_5`는 이 저장소의 `car/vehicles/UNICORN/UNICORN_5.usd`이고 UR-Isaac에서 달림 |
+| Slash 4x4, Fiesta, HAMA, F1 | 아직 공개하지 않음(그림만) |
+
+RoboRacer 차 다섯 대는 detection box(`car/devices/detection_box/`)를 뒷바퀴 축 가운데에 얹은 모습이다. 상자는 그림에만 더했고 차 파일에는 아직 없다.
+차끼리의 크기 비율은 실제와 다르다. 일부 부품은 사진으로 추정했다.
 
 
 `sim`(unicorn-racing 조직의 시뮬레이터 저장소)이 쓰는 큰 파일(코드가 아닌 것)을 모은 저장소다. 버전 0.1.1-beta.
@@ -89,13 +118,13 @@ UNICORN_5 1/10 car: double-wishbone chassis, tire material, Mid-360, camera and 
 https://github.com/unicorn-racing/ur-sim-assets를 받아 README.ko.md를 읽어라.
 "설치와 사용 → 직접"대로 이 컴퓨터에 에셋을 받아라
 (ur-isaac fetch-assets, 곧 sim/scripts/fetch_assets.sh).
-그다음 묶음의 체크섬과 MANIFEST.sha256의 파일마다 확인이 통과했는지 보고,
+그다음 묶음의 체크섬과 파일마다의 확인이 통과했는지 보고,
 에셋을 어디에 풀었는지 알려 줘.
 릴리스 묶음이 어디 있는지 모르면 나에게 물어라.
 ```
 
 에이전트는 릴리스 묶음이 있는 폴더로 `ur-isaac fetch-assets`를 돌린다.
-묶음의 체크섬 확인과 파일마다의 `MANIFEST.sha256` 확인이 통과했는지,
+묶음의 체크섬 확인과 파일마다의 확인이 통과했는지,
 파일이 `~/.local/share/ur-isaac/assets`(또는 `UR_ISAAC_ASSETS`; UR-Isaac 0.2 전에는 `~/.local/share/racing-sim/assets`, `RACING_SIM_ASSETS`)에 있는지 본다.
 
 ### 직접
@@ -107,13 +136,12 @@ ur-isaac fetch-assets <묶음이 있는 폴더 또는 host:폴더>     # = sim/s
 ```
 
 `sim-assets-0.1.1-beta.tar.zst`와 `.sha256`을 복사하고, 묶음의 체크섬을 확인하고, `~/.local/share/ur-isaac/assets`
-(또는 `UR_ISAAC_ASSETS`)에 풀고, 파일마다 `MANIFEST.sha256`을 확인한다.
+(또는 `UR_ISAAC_ASSETS`)에 풀고, 묶음 안의 체크섬 목록으로 파일마다 확인한다.
 
 ## 묶음 만들기 (관리자)
 
 ```bash
-./make_manifest.sh && git commit -am "..."    # 에셋을 바꿨으면
-./make_archive.sh dist                         # dist/sim-assets-<VERSION>.tar.zst + .sha256 (HEAD에서 git archive)
+./make_archive.sh dist                         # dist/sim-assets-<VERSION>.tar.zst + .sha256 (HEAD에서 만들고 체크섬 목록을 넣는다)
 ```
 
 ## 출처
