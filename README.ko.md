@@ -8,7 +8,7 @@
 
 <h1 align="center">ur-sim-assets</h1>
 
-<p align="center"><b>The car, its sensors and the lab hall as USD, for UR-Isaac</b></p>
+<p align="center"><b>The car, its sensors and the lab hall for UR-MuJoCo and UR-Isaac</b></p>
 
 <p align="center">
   <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-2ED47A?style=flat-square">
@@ -51,33 +51,35 @@
 
 ## 차량
 
+모든 차는 [UR-MuJoCo](https://github.com/unicorn-racing/ur-mujoco)와 [UR-Isaac](https://github.com/unicorn-racing/ur-isaac) 양쪽에서 달리도록 만든다. 차 파일의 기준은 이 저장소이고, 두 시뮬레이터가 같은 차를 여기서 읽는다. 지금 한 대씩 공통 형식으로 옮기는 중이라, 아직 모든 차가 양쪽에서 달리는 것은 아니다.
+
 <table>
 <tr>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#srx8-gte-r"><img src="docs/img/cars/srx8_gte_r.gif" alt="SRX8 GTE-R turning on a stage" width="100%"></a><br><b>SRX8 GTE-R</b><br><sub>✅ <a href="https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8">UR-MuJoCo</a> 주행 가능</sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#slash-carbon"><img src="docs/img/cars/slash_carbon.gif" alt="Slash carbon turning on a stage" width="100%"></a><br><b>Slash carbon</b><br><sub>✅ <a href="https://github.com/unicorn-racing/ur-isaac">UR-Isaac</a> 주행 가능</sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#srx8-gte"><img src="docs/img/cars/srx8_gte.gif" alt="SRX8 GTE turning on a stage" width="100%"></a><br><b>SRX8 GTE</b><br><sub>3D 모델만</sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#slash-4x4"><img src="docs/img/cars/slash.gif" alt="Slash 4x4 turning on a stage" width="100%"></a><br><b>Slash 4x4</b><br><sub>3D 모델만</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#srx8-gte-r"><img src="docs/img/cars/srx8_gte_r.gif" alt="SRX8 GTE-R turning on a stage" width="100%"></a><br><b>SRX8 GTE-R</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#slash-carbon"><img src="docs/img/cars/slash_carbon.gif" alt="Slash carbon turning on a stage" width="100%"></a><br><b>Slash carbon</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#srx8-gte"><img src="docs/img/cars/srx8_gte.gif" alt="SRX8 GTE turning on a stage" width="100%"></a><br><b>SRX8 GTE</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#slash-4x4"><img src="docs/img/cars/slash.gif" alt="Slash 4x4 turning on a stage" width="100%"></a><br><b>Slash 4x4</b></td>
 </tr>
 <tr>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#fiesta"><img src="docs/img/cars/fiesta.gif" alt="Fiesta turning on a stage" width="100%"></a><br><b>Fiesta</b><br><sub>3D 모델만</sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#hama"><img src="docs/img/cars/hama.gif" alt="HAMA turning on a stage" width="100%"></a><br><b>HAMA</b><br><sub>3D 모델만</sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#f1"><img src="docs/img/cars/f1.gif" alt="F1 turning on a stage" width="100%"></a><br><b>F1</b><br><sub>3D 모델만</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#fiesta"><img src="docs/img/cars/fiesta.gif" alt="Fiesta turning on a stage" width="100%"></a><br><b>Fiesta</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#hama"><img src="docs/img/cars/hama.gif" alt="HAMA turning on a stage" width="100%"></a><br><b>HAMA</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars/#f1"><img src="docs/img/cars/f1.gif" alt="F1 turning on a stage" width="100%"></a><br><b>F1</b></td>
 <td width="25%" align="center" valign="middle"><a href="https://unicorn-racing.github.io/posts/simulator-cars/"><b>블로그에서 차 고르기 →</b></a></td>
 </tr>
 </table>
 
-| 차 | 파일이 있는 곳 |
+| 차 | 지금 있는 파일 |
 |---|---|
-| SRX8 GTE-R | [`ur-mujoco/srx8/assets`](https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8/assets) (CPU·GPU 시뮬레이션용 가벼운 메시) |
-| Slash carbon | 이 저장소의 `car/chassis/carbon/` (같은 차의 이전 메시. 그림은 새 모델이다) |
-| SRX8 GTE | 아직 공개 안 함. 맨 처음 판인 `UNICORN_5`는 이 저장소의 `car/vehicles/UNICORN/UNICORN_5.usd`이고 UR-Isaac에서 달림 |
-| Slash 4x4, Fiesta, HAMA, F1 | 아직 공개하지 않음(그림만) |
+| SRX8 GTE-R | [`ur-mujoco/srx8/assets`](https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8/assets)의 가벼운 메시, 이 저장소로 옮길 예정 |
+| Slash carbon | `car/chassis/carbon/` (이전 메시) |
+| SRX8 GTE | `car/vehicles/UNICORN/UNICORN_5.usd` (첫 판) |
+| Slash 4x4, Fiesta, HAMA, F1 | 이 저장소에 올릴 예정 |
 
 RoboRacer 차 다섯 대는 detection box(`car/devices/detection_box/`)를 뒷바퀴 축 가운데에 얹은 모습이다. 상자는 그림에만 더했고 차 파일에는 아직 없다.
 차끼리의 크기 비율은 실제와 다르다. 일부 부품은 사진으로 추정했다.
 
 
-`sim`(unicorn-racing 조직의 시뮬레이터 저장소)이 쓰는 큰 파일(코드가 아닌 것)을 모은 저장소다. 버전 0.1.1-beta.
+두 시뮬레이터 UR-MuJoCo와 UR-Isaac(아래의 `sim`)이 쓰는 큰 파일(코드가 아닌 것)을 모은 저장소다. 버전 0.1.1-beta.
 
 | 폴더 | 내용 | 크기 |
 |---|---|---|

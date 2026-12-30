@@ -8,7 +8,7 @@
 
 <h1 align="center">ur-sim-assets</h1>
 
-<p align="center"><b>The car, its sensors and the lab hall as USD, for UR-Isaac</b></p>
+<p align="center"><b>The car, its sensors and the lab hall for UR-MuJoCo and UR-Isaac</b></p>
 
 <p align="center">
   <img alt="license: MIT" src="https://img.shields.io/badge/license-MIT-2ED47A?style=flat-square">
@@ -51,33 +51,35 @@
 
 ## Vehicles
 
+Every car is made to drive in both [UR-MuJoCo](https://github.com/unicorn-racing/ur-mujoco) and [UR-Isaac](https://github.com/unicorn-racing/ur-isaac). This repository is the one place for the car files, and both simulators load the same car from here. The cars are being moved into this shared format one by one, so not every car drives in both yet.
+
 <table>
 <tr>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#srx8-gte-r"><img src="docs/img/cars/srx8_gte_r.gif" alt="SRX8 GTE-R turning on a stage" width="100%"></a><br><b>SRX8 GTE-R</b><br><sub>✅ drives in <a href="https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8">UR-MuJoCo</a></sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#slash-carbon"><img src="docs/img/cars/slash_carbon.gif" alt="Slash carbon turning on a stage" width="100%"></a><br><b>Slash carbon</b><br><sub>✅ drives in <a href="https://github.com/unicorn-racing/ur-isaac">UR-Isaac</a></sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#srx8-gte"><img src="docs/img/cars/srx8_gte.gif" alt="SRX8 GTE turning on a stage" width="100%"></a><br><b>SRX8 GTE</b><br><sub>3D model only</sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#slash-4x4"><img src="docs/img/cars/slash.gif" alt="Slash 4x4 turning on a stage" width="100%"></a><br><b>Slash 4x4</b><br><sub>3D model only</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#srx8-gte-r"><img src="docs/img/cars/srx8_gte_r.gif" alt="SRX8 GTE-R turning on a stage" width="100%"></a><br><b>SRX8 GTE-R</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#slash-carbon"><img src="docs/img/cars/slash_carbon.gif" alt="Slash carbon turning on a stage" width="100%"></a><br><b>Slash carbon</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#srx8-gte"><img src="docs/img/cars/srx8_gte.gif" alt="SRX8 GTE turning on a stage" width="100%"></a><br><b>SRX8 GTE</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#slash-4x4"><img src="docs/img/cars/slash.gif" alt="Slash 4x4 turning on a stage" width="100%"></a><br><b>Slash 4x4</b></td>
 </tr>
 <tr>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#fiesta"><img src="docs/img/cars/fiesta.gif" alt="Fiesta turning on a stage" width="100%"></a><br><b>Fiesta</b><br><sub>3D model only</sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#hama"><img src="docs/img/cars/hama.gif" alt="HAMA turning on a stage" width="100%"></a><br><b>HAMA</b><br><sub>3D model only</sub></td>
-<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#f1"><img src="docs/img/cars/f1.gif" alt="F1 turning on a stage" width="100%"></a><br><b>F1</b><br><sub>3D model only</sub></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#fiesta"><img src="docs/img/cars/fiesta.gif" alt="Fiesta turning on a stage" width="100%"></a><br><b>Fiesta</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#hama"><img src="docs/img/cars/hama.gif" alt="HAMA turning on a stage" width="100%"></a><br><b>HAMA</b></td>
+<td width="25%" align="center" valign="top"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/#f1"><img src="docs/img/cars/f1.gif" alt="F1 turning on a stage" width="100%"></a><br><b>F1</b></td>
 <td width="25%" align="center" valign="middle"><a href="https://unicorn-racing.github.io/posts/simulator-cars-en/"><b>Pick a car on the blog →</b></a></td>
 </tr>
 </table>
 
-| Car | Where its files are |
+| Car | Files today |
 |---|---|
-| SRX8 GTE-R | [`ur-mujoco/srx8/assets`](https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8/assets) (a lighter mesh, for CPU and GPU simulation) |
-| Slash carbon | here, `car/chassis/carbon/` (an earlier mesh of the same car; the picture shows the newer model) |
-| SRX8 GTE | not published yet; its first version, `UNICORN_5`, is here (`car/vehicles/UNICORN/UNICORN_5.usd`) and drives in UR-Isaac |
-| Slash 4x4, Fiesta, HAMA, F1 | not published yet, pictures only |
+| SRX8 GTE-R | a lighter mesh in [`ur-mujoco/srx8/assets`](https://github.com/unicorn-racing/ur-mujoco/tree/main/srx8/assets), to be moved here |
+| Slash carbon | `car/chassis/carbon/` (an earlier mesh) |
+| SRX8 GTE | `car/vehicles/UNICORN/UNICORN_5.usd` (its first version) |
+| Slash 4x4, Fiesta, HAMA, F1 | to be added here |
 
 The five RoboRacer cars are shown with the detection box (`car/devices/detection_box/`), centred over the rear axle. The box is added for the pictures; the car files do not contain it yet.
 Sizes are not to scale between cars. Some parts are estimated from photos.
 
 
-This repository holds the large files (not code) that `sim` (the simulator repository of the unicorn-racing organization) uses. Version 0.1.1-beta.
+This repository holds the large files (not code) that the two simulators, UR-MuJoCo and UR-Isaac (`sim` below), use. Version 0.1.1-beta.
 
 | Folder | Contents | Size |
 |---|---|---|
